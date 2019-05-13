@@ -18,7 +18,7 @@ Zasoby pobiera się po adresie URL. Jeżeli URL nie ma swojego odpowiednika w ba
 Przed zainstalowaniem aplikacji należy mieć zainstalowany [docker-compose](https://docs.docker.com/compose/install/).
 * Ściągnięcie projektu z repozytorium: `git clone https://github.com/Syemon/Pergamon.git`
 * Wejście do ściągniętej aplikacji: `cd MyDisc`
-* Uruchomienie kontenerów: `docker-compose up` lub `sudo docker-compose up'
+* Uruchomienie kontenerów: `docker-compose up` lub `sudo docker-compose up`
 
 
 
