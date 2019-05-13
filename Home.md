@@ -13,3 +13,12 @@ Wyszukiwanie zasobów wykonuje się w listowaniu zasobów za pomocą parametru q
 ### Pobieranie zasobów
 Zasoby pobiera się po adresie URL. Jeżeli URL nie ma swojego odpowiednika w bazie, to zostanie zwrócony błąd.
 
+# Instalacja
+
+Przed zainstalowaniem aplikacji należy mieć zainstalowany [docker-compose](https://docs.docker.com/compose/install/).
+* Ściągnięcie projektu z repozytorium: `https://github.com/Syemon/Pergamon.git`
+* Wejście do ściągniętej aplikacji: `cd MyDisc`
+* Uruchomienie kontenerów: `docker-compose up`
+
+
+
