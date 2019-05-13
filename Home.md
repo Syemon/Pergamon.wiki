@@ -4,6 +4,12 @@ Pergamon to proste API służące to przechowywania i pobierania zasobów z wys�
 ## Funkcjonalności
 API zostało udokumentowane na [OpenAPI 3.0](https://app.swaggerhub.com/apis-docs/Syemon4/Pergamon/1.0.0)
 ### Tworzenie zasobu
-Podczas tworzenia zasobu metadane są zapisywane w bazie danych, zaś same pliki sa przechowywane w systemi plików z nazwą wygenerowaną przez UUID, aby uniknąć nadpisania już istniejących plików.
+Podczas tworzenia zasobu metadane są zapisywane w bazie danych, zaś same pliki są przechowywane w systemie plików z nazwą wygenerowaną przez UUID, aby uniknąć nadpisania już istniejących plików.
 Jeżeli zostanie wysłany URL zasobu, który już istnieje w bazie danych to plik zostanie zaaktualizowany (nazwa z systemu pliku nie ulegnie zmianie, zostanie zmieniona jego "oficjalna" nazwa).
+### Listowanie zasobów
+Listowanie zasobów korzysta z architektury HATEOS, wraz zinformacjami o zasobie zostaje zwrócony link do jego pobrania.
+### Wyszukiwanie zasobów
+Wyszukiwanie zasobów wykonuje się w listowaniu zasobów za pomocą query stringa. Zostaną zwrócone zasoby, które zawierają podaną przez użytkownika frazę w swoim adresie URL.
+### Pobieranie zasobów
+Zasoby pobiera się po adresie URL. Jeżeli URL nie ma swojego odpowiednika w bazie, to zostanie zwrócony błąd.
 
